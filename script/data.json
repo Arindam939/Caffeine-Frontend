@@ -1,0 +1,801 @@
+[
+  {
+    "id": "espresso",
+    "title": "Espresso",
+    "desc": "Bold & Intense",
+    "price": 130,
+    "image": "./assets/coffee_img/espresso.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [
+      "black coffee"
+    ],
+    "about": "Born in Italy, where Turin's Angelo Moriondo patented an early espresso machine in 1884. Hot water is pushed under pressure through finely ground coffee, giving a small, rich shot topped with golden crema. It is the heart of almost every coffee on our menu."
+  },
+  {
+    "id": "hot-americano",
+    "title": "Hot Americano",
+    "desc": "Smooth & Full-Bodied",
+    "price": 150,
+    "image": "./assets/coffee_img/hot_americano.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [
+      "black coffee"
+    ],
+    "about": "The story goes that American soldiers in Italy during the Second World War added hot water to espresso to make it taste more like the coffee back home. You get the depth of a fresh espresso shot in a longer, gentler cup, perfect for slow sipping."
+  },
+  {
+    "id": "hot-latte",
+    "title": "Hot Latte",
+    "desc": "Silky Comfort",
+    "price": 170,
+    "image": "./assets/coffee_img/hot_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Latte is short for caffè latte, Italian for milk coffee. A shot of espresso meets plenty of steamed milk and a thin cap of velvety microfoam. That silky foam is what lets baristas pour hearts and leaves on top."
+  },
+  {
+    "id": "chocolate-latte",
+    "title": "Chocolate Latte",
+    "desc": "Chocolate Bliss",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_chocolate_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "A café twist on the Italian latte, with chocolate made from cacao, first cultivated in the Americas. Espresso, rich chocolate and steamed milk come together like a dessert you can drink, with enough coffee to keep you going."
+  },
+  {
+    "id": "cinnamon-latte",
+    "title": "Cinnamon Latte",
+    "desc": "Spiced Elegance",
+    "price": 185,
+    "image": "./assets/coffee_img/hot_cinnamon_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Cinnamon, the fragrant bark of a tropical tree long grown in Sri Lanka, was once precious enough to be a gift for kings. We stir its warmth into espresso and steamed milk and finish with a light dusting on the foam."
+  },
+  {
+    "id": "maple-cinnamon-latte",
+    "title": "Maple Cinnamon Latte",
+    "desc": "Maple Warmth",
+    "price": 185,
+    "image": "./assets/coffee_img/hot_maple_cinnamon_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Indigenous peoples of North America were the first to turn maple sap into sweetener, and Canada is famous for it today. It takes around 40 litres of sap to make 1 litre of syrup. Here it joins cinnamon, espresso and steamed milk."
+  },
+  {
+    "id": "pumpkin-spice-latte",
+    "title": "Pumpkin Spice Latte",
+    "desc": "Autumn in a Cup",
+    "price": 185,
+    "image": "./assets/coffee_img/hot_pumpkin_spice_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "An American autumn favourite that became a café sensation in 2003. The name comes from the spices of pumpkin pie: cinnamon, nutmeg, ginger and clove. Blended with espresso and steamed milk, it tastes like a festive evening."
+  },
+  {
+    "id": "hot-caramel-latte",
+    "title": "Hot Caramel Latte",
+    "desc": "Caramel Indulgence",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_caramel_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Caramel is the delicious result of heating sugar until it turns amber and develops deep, toasty flavours. We fold buttery caramel into espresso and steamed milk and drizzle more on top, so the first sip is the sweetest."
+  },
+  {
+    "id": "hot-vanilla-latte",
+    "title": "Hot Vanilla Latte",
+    "desc": "Vanilla Dream",
+    "price": 185,
+    "image": "./assets/coffee_img/hot_vanilla_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Vanilla comes from an orchid native to Mexico. In 1841, Edmond Albius, a 12-year-old enslaved boy on Réunion island, discovered a practical way to pollinate it by hand. Its soft sweetness rounds off our espresso and steamed milk."
+  },
+  {
+    "id": "hot-matcha-latte",
+    "title": "Hot Matcha Latte",
+    "desc": "Earthy Refreshment",
+    "price": 220,
+    "image": "./assets/coffee_img/hot_matcha_latte.jpg",
+    "categories": [
+      "hot",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Powdered tea travelled from China to Japan, where matcha became the soul of the tea ceremony. The leaves are shaded for weeks before harvest, deepening their green colour and savoury sweetness. Whisked with warm milk, it is earthy and calming."
+  },
+  {
+    "id": "flatwhite",
+    "title": "Flatwhite",
+    "desc": "Velvety & Strong",
+    "price": 170,
+    "image": "./assets/coffee_img/hot_flatwhite.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [],
+    "about": "Australia and New Zealand both proudly claim the flat white, which rose to fame in the 1980s. It combines espresso with a thin layer of fine microfoam. With less milk than a typical latte, the coffee speaks louder."
+  },
+  {
+    "id": "frappuccino",
+    "title": "Frappuccino",
+    "desc": "Blended & Icy",
+    "price": 170,
+    "image": "./assets/coffee_img/hot_frappuccino.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [],
+    "about": "A blend of the words frappé and cappuccino, this drink was born in Massachusetts in the 1990s. Coffee, milk, ice and syrup are blended until thick and smooth, then crowned with cream. It is half coffee, half treat."
+  },
+  {
+    "id": "boba-coffee",
+    "title": "Boba Coffee",
+    "desc": "Chewy Pearl Twist",
+    "price": 170,
+    "image": "./assets/coffee_img/hot_boba_coffee.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [],
+    "about": "Boba took off in Taiwan in the 1980s. Its chewy pearls are made from tapioca, which comes from the cassava root, and are usually sweetened in brown sugar syrup. Paired with coffee and milk, every sip comes with a bite."
+  },
+  {
+    "id": "hot-cappuccino",
+    "title": "Hot Cappuccino",
+    "desc": "Frothy Classic",
+    "price": 170,
+    "image": "./assets/coffee_img/hot_cappuccino.jpg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Italy's classic gets its name from the Capuchin friars, whose brown robes resemble the colour of coffee mixed with milk. Espresso, steamed milk and a thick, airy layer of foam make it bold at the base and cloud-soft on top."
+  },
+  {
+    "id": "chocolate-cappuccino",
+    "title": "Chocolate Cappuccino",
+    "desc": "Cocoa Delight",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_chocolate_cappuccino.jpg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Our take on the Italian cappuccino adds chocolate to the espresso and dusts cocoa over a deep layer of foam. The Aztecs valued cacao so highly that they used the beans as money. Here, you can simply enjoy it."
+  },
+  {
+    "id": "french-vanilla-cappuccino",
+    "title": "French Vanilla Cappuccino",
+    "desc": "Creamy Vanilla",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_french_vanilla_cappuccino.jpg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "The name French vanilla comes from a French style of making custard-rich ice cream with egg yolks and vanilla. That mellow, creamy flavour meets espresso and foamed milk for a cappuccino that is smooth from start to finish."
+  },
+  {
+    "id": "butterscotch-cappuccino",
+    "title": "Butterscotch Cappuccino",
+    "desc": "Buttery Sweetness",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_butterscotch_cappuccino.jpg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Butterscotch is linked to Doncaster, England, where it was sold as a sweet in the early 1800s. Brown sugar and butter give it a flavour deeper than plain caramel, which melts beautifully into espresso and airy milk foam."
+  },
+  {
+    "id": "ginger-cappuccino",
+    "title": "Ginger Cappuccino",
+    "desc": "Adrak Kick",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_ginger_cappuccino.jpg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Ginger has been part of Indian kitchens for thousands of years, and nothing says comfort like adrak on a chilly day. We bring its lively warmth to an Italian cappuccino, for a cup that feels both familiar and new."
+  },
+  {
+    "id": "maple-cinnamon-cappuccino",
+    "title": "Maple Cinnamon Cappuccino",
+    "desc": "Sweet Spice Foam",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_maple_cinnamon_cappuccino.jpg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Canadian-style maple sweetness and warm cinnamon meet Italy's cappuccino. Maple syrup is collected as the frosty nights of late winter give way to mild days and the sap begins to flow. It gives this cup a woody, caramel-like finish."
+  },
+  {
+    "id": "mocha-cappuccino",
+    "title": "Mocha Cappuccino",
+    "desc": "Coffee Meets Cocoa",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_mocha_cappuccino.jpeg",
+    "categories": [
+      "hot",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Mocha takes its name from Al-Makha, a Yemeni port that was once a great centre of the coffee trade. Today it means coffee and chocolate together: espresso, cocoa and steamed milk under a generous cap of foam."
+  },
+  {
+    "id": "hot-mocha-milk",
+    "title": "Hot Mocha Milk",
+    "desc": "Mocha Magic",
+    "price": 190,
+    "image": "./assets/coffee_img/hot_mocha_milk.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [],
+    "about": "Named in the spirit of Yemen's historic coffee port of Mocha, this cosy drink leans on the milky side. Chocolate and a touch of coffee are stirred into steamed milk, a gentle choice when you want comfort more than a strong kick."
+  },
+  {
+    "id": "hot-caramel-macchiato",
+    "title": "Hot Caramel Macchiato",
+    "desc": "Caramel Layers",
+    "price": 210,
+    "image": "./assets/coffee_img/hot_caramel_macchiato.jpg",
+    "categories": [
+      "hot"
+    ],
+    "keywords": [],
+    "about": "Macchiato means stained or marked in Italian. In this modern café favourite, espresso is poured over vanilla-sweetened steamed milk, marking the foam, then finished with a crisscross of caramel. Sip through the layers and watch the flavour change."
+  },
+  {
+    "id": "iced-americano",
+    "title": "Iced Americano",
+    "desc": "Crisp & Refreshing",
+    "price": 150,
+    "image": "./assets/coffee_img/iced_americano.jpg",
+    "categories": [
+      "cold"
+    ],
+    "keywords": [
+      "black coffee"
+    ],
+    "about": "The Americano, linked to American soldiers in wartime Italy, gets a cool makeover. Espresso is poured over cold water and ice for a clean, bright drink that lets the coffee shine. It is a great companion for hot Indian afternoons."
+  },
+  {
+    "id": "iced-latte",
+    "title": "Iced Latte",
+    "desc": "Chilled Smoothness",
+    "price": 180,
+    "image": "./assets/coffee_img/iced_latte.jpg",
+    "categories": [
+      "cold",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Cold coffee has a long history, including mazagran, a sweetened iced coffee from 19th-century Algeria. Our version pours espresso over chilled milk and ice, creating a lovely swirl before you stir. Simple, mellow and refreshing."
+  },
+  {
+    "id": "iced-caramel-latte",
+    "title": "Iced Caramel Latte",
+    "desc": "Caramel Crush",
+    "price": 200,
+    "image": "./assets/coffee_img/iced_caramel_latte.jpg",
+    "categories": [
+      "cold",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Italy's milk coffee meets golden caramel over ice. Espresso, cold milk and caramel syrup are finished with a drizzle down the glass. A pinch of salt is a classic partner for caramel, a pairing made famous by Brittany in France."
+  },
+  {
+    "id": "iced-vanilla-latte",
+    "title": "Iced Vanilla Latte",
+    "desc": "Vanilla Breeze",
+    "price": 195,
+    "image": "./assets/coffee_img/iced_vanilla_latte.jpg",
+    "categories": [
+      "cold",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Real vanilla pods are cured for months to develop their aroma, one reason vanilla ranks among the world's costliest spices. Its mellow sweetness flows through espresso, cold milk and ice for an easy, breezy drink."
+  },
+  {
+    "id": "iced-mocha-latte",
+    "title": "Iced Mocha Latte",
+    "desc": "Mocha Delight",
+    "price": 200,
+    "image": "./assets/coffee_img/iced_mocha_latte.jpg",
+    "categories": [
+      "cold",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Coffee and chocolate, a pairing that carries the name of Yemen's old port of Mocha, served cold and creamy. Espresso and chocolate syrup are mixed with chilled milk and ice, like a milkshake that has had a proper wake-up."
+  },
+  {
+    "id": "iced-matcha-latte",
+    "title": "Iced Matcha Latte",
+    "desc": "Cool Green Calm",
+    "price": 230,
+    "image": "./assets/coffee_img/iced_matcha_latte.jpg",
+    "categories": [
+      "cold",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "Japan's prized powdered green tea, served chilled. Because you drink the whole ground leaf rather than an infusion, matcha has a vivid colour and full flavour. It contains natural caffeine along with an amino acid called L-theanine."
+  },
+  {
+    "id": "iced-vanilla-matcha-latte",
+    "title": "Iced Vanilla Matcha Latte",
+    "desc": "Matcha Bliss",
+    "price": 250,
+    "image": "./assets/coffee_img/iced_vanilla_matcha_latte.jpg",
+    "categories": [
+      "cold",
+      "latte"
+    ],
+    "keywords": [],
+    "about": "East meets West: shade-grown Japanese matcha and vanilla, an orchid spice with Mexican roots. The vanilla softens matcha's grassy edge, while cold milk and ice turn it into a pale green treat that looks as good as it tastes."
+  },
+  {
+    "id": "iced-mocha",
+    "title": "Iced Mocha",
+    "desc": "Frosted Chocolate",
+    "price": 200,
+    "image": "./assets/coffee_img/iced_mocha.jpg",
+    "categories": [
+      "cold"
+    ],
+    "keywords": [],
+    "about": "Espresso, chocolate, milk and ice, finished for a true dessert feel. Its name honours Al-Makha in Yemen, whose coffee was famous among traders centuries ago. Ideal when you cannot choose between a coffee and a chocolate shake."
+  },
+  {
+    "id": "iced-mexican-mocha",
+    "title": "Iced Mexican Mocha",
+    "desc": "Chocolate with a Kick",
+    "price": 220,
+    "image": "./assets/coffee_img/iced_mexican_mocha.jpg",
+    "categories": [
+      "cold"
+    ],
+    "keywords": [],
+    "about": "Inspired by the Maya and Aztecs of Mesoamerica, who enjoyed cacao drinks spiced with chilli. We add cinnamon and a gentle pinch of chilli to iced coffee and chocolate. It is cool at first, with a warm surprise after."
+  },
+  {
+    "id": "iced-cappuccino",
+    "title": "Iced Cappuccino",
+    "desc": "Chilled Foam Classic",
+    "price": 190,
+    "image": "./assets/coffee_img/iced_cappuccino.jpg",
+    "categories": [
+      "cold",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "The Italian favourite reimagined for summer. Espresso and cold milk are poured over ice and topped with a fluffy layer of cold foam, named after a drink that itself takes its name from the brown robes of Capuchin friars."
+  },
+  {
+    "id": "frozen-vanilla-cappuccino",
+    "title": "Frozen Vanilla Cappuccino",
+    "desc": "Vanilla Frost",
+    "price": 190,
+    "image": "./assets/coffee_img/iced_french_vanilla_cappuccino.jpg",
+    "categories": [
+      "cold",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "A frosty, blended cousin of the Italian cappuccino. Coffee, milk, vanilla and ice are whirled into a thick, creamy drink. The French vanilla style takes its inspiration from rich custard desserts, so think coffee with an ice cream mood."
+  },
+  {
+    "id": "butterscotch-iced-cappuccino",
+    "title": "Butterscotch Iced Cappuccino",
+    "desc": "Butterscotch Chill",
+    "price": 190,
+    "image": "./assets/coffee_img/iced_butterscotch_cappuccino.jpg",
+    "categories": [
+      "cold",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "England's old-fashioned butterscotch, made from brown sugar and butter, goes cold and coffee-loving. Blended into espresso and chilled milk and topped with cold foam, it brings a toffee-like richness to every sip."
+  },
+  {
+    "id": "iced-maple-cinnamon-cappuccino",
+    "title": "Iced Maple Cinnamon Cappuccino",
+    "desc": "Maple Spice Chill",
+    "price": 190,
+    "image": "./assets/coffee_img/iced_maple_cinnamon_cappuccino.jpg",
+    "categories": [
+      "cold",
+      "cappuccino"
+    ],
+    "keywords": [],
+    "about": "Maple from North America and cinnamon from South Asia meet over ice. Espresso and cold milk carry the woody sweetness of maple, while a sprinkle of cinnamon on the foam gives a warm aroma to a cool drink."
+  },
+  {
+    "id": "iced-caramel-macchiato",
+    "title": "Iced Caramel Macchiato",
+    "desc": "Sweet Layers",
+    "price": 220,
+    "image": "./assets/coffee_img/iced_caramel_macchiato.jpg",
+    "categories": [
+      "cold"
+    ],
+    "keywords": [],
+    "about": "A modern café creation with an Italian name meaning marked. Vanilla and cold milk go in first, espresso floats on top and caramel finishes the glass. Enjoy the striking layers for a moment before you give it a swirl."
+  },
+  {
+    "id": "chocolate-chip-cookie",
+    "title": "Chocolate Chip Cookie",
+    "desc": "Melty Original",
+    "price": 190,
+    "image": "./assets/cookies_img/chocolate_chip_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Ruth Wakefield created the chocolate chip cookie in the 1930s at the Toll House Inn in Massachusetts, USA. Butter, brown sugar and plenty of chocolate chips give ours crisp edges, a soft middle and pockets of melting chocolate."
+  },
+  {
+    "id": "chocolate-peanut-butter-cookie",
+    "title": "Chocolate & Peanut Butter Cookie",
+    "desc": "Sweet & Nutty",
+    "price": 190,
+    "image": "./assets/cookies_img/chocolate_and_peenut_butter_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Two American favourites in one bite. Despite its name, the peanut is not a true nut but a legume that grows underground, first cultivated in South America. Roasted peanut butter adds a salty richness to deep chocolate."
+  },
+  {
+    "id": "butter-cookie",
+    "title": "Butter Cookie",
+    "desc": "Melt-in-Mouth",
+    "price": 190,
+    "image": "./assets/cookies_img/butter_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "A cousin of the French sablé from Normandy, whose name means sandy, after its fine crumbly texture. With butter, sugar and flour doing the work, there is nowhere to hide. It is simple, golden and lovely with coffee."
+  },
+  {
+    "id": "brownie-cookie",
+    "title": "Brownie Cookie",
+    "desc": "Fudgy Centre",
+    "price": 190,
+    "image": "./assets/cookies_img/Brownie_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "The brownie is an American invention from the late 1800s. We give its fudgy soul a cookie shape: dark chocolate, butter and sugar bake into a crackly, shiny top with a dense, chewy middle. Two favourites, no need to choose."
+  },
+  {
+    "id": "chocolate-heart-cookie",
+    "title": "Chocolate Heart Cookie",
+    "desc": "Baked with Love",
+    "price": 190,
+    "image": "./assets/cookies_img/cutt_out_chocolate_sugar_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Cut-out cookies are a long European festive tradition that settlers carried to America. Ours is a cocoa-rich sugar cookie shaped into a heart, crisp and sweet. It makes a little edible message for someone you like."
+  },
+  {
+    "id": "peanut-butter-choco-chip-cookie",
+    "title": "Peanut Butter Choco Chip Cookie",
+    "desc": "Nutty Choco Crunch",
+    "price": 190,
+    "image": "./assets/cookies_img/peenut_butter_chocolate_chip_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Peanut butter cookies began appearing in American recipes in the early 1900s, and many bakers still mark them with a fork in a crisscross. We load ours with chocolate chips for a chewy, salty-sweet bite."
+  },
+  {
+    "id": "danish-butter-cookie",
+    "title": "Danish Butter Cookie",
+    "desc": "Royal Danish Crunch",
+    "price": 190,
+    "image": "./assets/cookies_img/danis_butter_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Denmark's famous butter cookies are known around the world for their round blue tins, which in many homes later become sewing boxes. Generous butter and a sprinkle of sugar give ours a delicate snap and rich aroma."
+  },
+  {
+    "id": "oreo-chocolate-cookie",
+    "title": "Oreo Chocolate Cookie",
+    "desc": "Cookies & Cream",
+    "price": 190,
+    "image": "./assets/cookies_img/oreo_chocolate_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "The Oreo first appeared in New York in 1912 and became one of the world's best-known biscuits. We fold crunchy Oreo pieces into a chocolate cookie, so you get dark cocoa, creamy sweetness and crunch together."
+  },
+  {
+    "id": "red-velvet-choco-chip-cookie",
+    "title": "Red Velvet Choco Chip Cookie",
+    "desc": "Ruby Indulgence",
+    "price": 190,
+    "image": "./assets/cookies_img/red_velvet_chocolate_chip_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Red velvet rose to fame in America in the early 20th century. A hint of cocoa and a tangy note give it a flavour of its own, and its striking red colour does the rest. White or dark chips add a creamy finish."
+  },
+  {
+    "id": "strawberry-heart-cookie",
+    "title": "Strawberry Heart Cookie",
+    "desc": "Berry Sweetheart",
+    "price": 190,
+    "image": "./assets/cookies_img/strawberry_heart_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "A heart-shaped treat with a fruity twist. Here is a fun fact: botanists do not count the strawberry as a true berry, and the tiny dots on its skin are each a separate fruit. Sweet, pink and made for sharing."
+  },
+  {
+    "id": "strawberry-cookie",
+    "title": "Strawberry Cookie",
+    "desc": "Fruity & Soft",
+    "price": 190,
+    "image": "./assets/cookies_img/strawberry_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "The modern garden strawberry was born in 18th-century France, from a cross between two species brought from the Americas. Its bright, tangy sweetness runs through a soft, buttery cookie that tastes like a summer picnic."
+  },
+  {
+    "id": "lemon-sugar-cookie",
+    "title": "Lemon Sugar Cookie",
+    "desc": "Zesty & Bright",
+    "price": 190,
+    "image": "./assets/cookies_img/lemon_sugar_cookie.jpg",
+    "categories": [
+      "cookie"
+    ],
+    "keywords": [],
+    "about": "Lemons are believed to have first grown in the region around northeast India. Fresh zest holds the fragrant oils, which we pair with butter and a sugary crust for a cookie that is sweet, tangy and wonderfully refreshing."
+  },
+  {
+    "id": "smoked-chicken-wrap",
+    "title": "Smoked Chicken Wrap",
+    "desc": "Smoky & Hearty",
+    "price": 190,
+    "image": "./assets/food_img/smoked_chicken_wrap.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "The café wrap became popular in the United States in the 1990s, borrowing from Mexico's tortilla tradition. Tender smoked chicken, crunchy vegetables and a creamy sauce are rolled tight, making a full meal you can hold in one hand."
+  },
+  {
+    "id": "chicken-pepperoni-sandwich",
+    "title": "Chicken Pepperoni Sandwich",
+    "desc": "Spiced & Savoury",
+    "price": 190,
+    "image": "./assets/food_img/chicken_peparoni_sandwich.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Pepperoni is an Italian-American creation, although in Italian the similar word peperoni means bell peppers. Our chicken version brings paprika-style spice, layered with melty cheese between toasted bread for a bold, savoury bite."
+  },
+  {
+    "id": "chicken-taco",
+    "title": "Chicken Taco",
+    "desc": "Mexican Street Style",
+    "price": 190,
+    "image": "./assets/food_img/chicken_taco.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Mexico's beloved taco is older than the cafés that serve it, built on the tortilla, a staple since ancient Mesoamerica. Ours is filled with spiced chicken, fresh salsa and a squeeze of lime. Best eaten with a slight tilt of the head."
+  },
+  {
+    "id": "bbq-chicken-wrap",
+    "title": "BBQ Chicken Wrap",
+    "desc": "Sticky & Smoky",
+    "price": 190,
+    "image": "./assets/food_img/bbq_chicken_wrap.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "The word barbecue traces back to barbacoa, from the Taíno people of the Caribbean. Juicy chicken is coated in a sweet, smoky, tangy sauce and wrapped with crisp vegetables. Keep a napkin close."
+  },
+  {
+    "id": "tortilla-crispy-chicken-wrap",
+    "title": "Tortilla Crispy Chicken Wrap",
+    "desc": "Crunch in a Wrap",
+    "price": 190,
+    "image": "./assets/food_img/tortilla_crispy_chicken_wrap.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "The tortilla comes from ancient Mesoamerica, where it was made from maize. We wrap ours around golden, crispy-coated chicken, fresh greens and a creamy sauce, so you get a soft outside and a loud crunch inside."
+  },
+  {
+    "id": "avocado-egg-sandwich",
+    "title": "Avocado Egg Sandwich",
+    "desc": "Creamy Protein Boost",
+    "price": 190,
+    "image": "./assets/food_img/avocado_egg_sandwich.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Avocados come from Mexico and Central America, and the Aztecs called them ahuacatl. Buttery mashed avocado meets egg and a touch of seasoning on toasted bread. It is a filling choice for breakfast or a late lunch."
+  },
+  {
+    "id": "avocado-sandwich",
+    "title": "Avocado Sandwich",
+    "desc": "Fresh & Green",
+    "price": 190,
+    "image": "./assets/food_img/avocado_sandwich.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Botanically, the avocado is a large berry with one big seed. We mash it with lemon, salt and pepper and layer it with crisp vegetables on toasted bread. It is light, creamy and full of fresh flavour."
+  },
+  {
+    "id": "vegan-smoky-taco",
+    "title": "Vegan Smoky Taco",
+    "desc": "Plant-Powered Smoke",
+    "price": 190,
+    "image": "./assets/food_img/vegan_smoky_taco.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Mexico's taco goes fully plant-based. Smoked paprika, a speciality of Spain's La Vera region, gives a deep, fire-roasted flavour to the filling, topped with salsa and lime. Even meat lovers may ask for a second one."
+  },
+  {
+    "id": "paneer-tikka-sandwich",
+    "title": "Paneer Tikka Sandwich",
+    "desc": "Desi Tandoori Bite",
+    "price": 190,
+    "image": "./assets/food_img/paneer_tikka_sandwich.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Paneer tikka is a star of North Indian tandoor cooking. Cubes of paneer are marinated in spiced yoghurt and charred, then tucked into toasted bread with onion, capsicum and mint chutney. A desi favourite in café form."
+  },
+  {
+    "id": "potato-cheese-balls",
+    "title": "Potato Cheese Balls",
+    "desc": "Crisp & Gooey",
+    "price": 190,
+    "image": "./assets/food_img/potato_cheese_balls.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Potatoes were first grown in the Andes of South America and reached India with European traders. Seasoned mash is wrapped around cheese, crumbed and fried until golden. Break one open and watch the cheese stretch."
+  },
+  {
+    "id": "crispy-chicken-nuggets",
+    "title": "Crispy Chicken Nuggets",
+    "desc": "Golden Poppers",
+    "price": 190,
+    "image": "./assets/food_img/crispy_chicken_nuggets.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Food scientist Robert C. Baker of Cornell University developed an early chicken nugget in the 1950s and 60s. Ours are bite-sized chicken pieces in a seasoned, crunchy coating, juicy inside and made for dipping."
+  },
+  {
+    "id": "cheese-sweet-corn-sandwich",
+    "title": "Cheese & Sweet Corn Sandwich",
+    "desc": "Cheesy & Sweet",
+    "price": 190,
+    "image": "./assets/food_img/cheese_and_sweet_corn_sandwich.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Maize was first domesticated in Mexico around 9,000 years ago. Today sweet corn and melted cheese are a much-loved pair in Indian cafés. Juicy kernels, gooey cheese and toasted bread make every bite comforting."
+  },
+  {
+    "id": "chocolate-croissant",
+    "title": "Chocolate Croissant",
+    "desc": "Flaky Choco Centre",
+    "price": 190,
+    "image": "./assets/food_img/chocolate_croissant.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "The croissant descends from Austria's crescent-shaped kipferl and was perfected by French bakers. Butter is folded into the dough again and again to create airy, flaky layers, hiding a rich chocolate centre."
+  },
+  {
+    "id": "vanilla-croissant",
+    "title": "Vanilla Croissant",
+    "desc": "Buttery Vanilla",
+    "price": 190,
+    "image": "./assets/food_img/vanilla_croissant.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "An Austrian-born, French-perfected pastry. Its layers puff up as water in the butter turns to steam in the oven. A smooth vanilla filling adds gentle sweetness to the crisp, golden shell."
+  },
+  {
+    "id": "veg-chilli-cheese-toast",
+    "title": "Veg Chilli Cheese Toast",
+    "desc": "Spicy Cheese Crunch",
+    "price": 190,
+    "image": "./assets/food_img/veg_chilli_cheese_toast.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "An Indian café classic with a travelled ingredient: chillies came from the Americas and reached India with the Portuguese in the 16th century. Green chilli, capsicum and bubbling cheese on crunchy toast bring the heat."
+  },
+  {
+    "id": "french-fries",
+    "title": "French Fries",
+    "desc": "Crisp Golden Classic",
+    "price": 190,
+    "image": "./assets/food_img/french_fries.jpg",
+    "categories": [
+      "food"
+    ],
+    "keywords": [],
+    "about": "Despite the name, Belgium and France both claim to have invented fries. The secret to a great batch is often frying twice: once to cook the inside and again to crisp the outside. Salted, golden and hard to share."
+  }
+]

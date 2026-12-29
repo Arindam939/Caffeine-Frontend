@@ -17,8 +17,8 @@ const rows = {
 };
 
 async function init() {
-  const response = await fetch("data_2.json");
-  if (!response.ok) throw new Error("Could not load data_2.json");
+  const response = await fetch("data.json");
+  if (!response.ok) throw new Error("Could not load data.json");
   const products = await response.json();
 
   for (const [id, category] of Object.entries(rows)) {
