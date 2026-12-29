@@ -3,7 +3,7 @@
     "id": "espresso",
     "title": "Espresso",
     "desc": "Bold & Intense",
-    "price": 130,
+    "price": 240,
     "image": "./assets/coffee_img/espresso.jpg",
     "categories": [
       "hot"
@@ -17,7 +17,7 @@
     "id": "hot-americano",
     "title": "Hot Americano",
     "desc": "Smooth & Full-Bodied",
-    "price": 150,
+    "price": 259,
     "image": "./assets/coffee_img/hot_americano.jpg",
     "categories": [
       "hot"
@@ -31,7 +31,7 @@
     "id": "hot-latte",
     "title": "Hot Latte",
     "desc": "Silky Comfort",
-    "price": 170,
+    "price": 299,
     "image": "./assets/coffee_img/hot_latte.jpg",
     "categories": [
       "hot",
@@ -44,7 +44,7 @@
     "id": "chocolate-latte",
     "title": "Chocolate Latte",
     "desc": "Chocolate Bliss",
-    "price": 190,
+    "price": 335,
     "image": "./assets/coffee_img/hot_chocolate_latte.jpg",
     "categories": [
       "hot",
@@ -57,7 +57,7 @@
     "id": "cinnamon-latte",
     "title": "Cinnamon Latte",
     "desc": "Spiced Elegance",
-    "price": 185,
+    "price": 335,
     "image": "./assets/coffee_img/hot_cinnamon_latte.jpg",
     "categories": [
       "hot",
@@ -70,7 +70,7 @@
     "id": "maple-cinnamon-latte",
     "title": "Maple Cinnamon Latte",
     "desc": "Maple Warmth",
-    "price": 185,
+    "price": 365,
     "image": "./assets/coffee_img/hot_maple_cinnamon_latte.jpg",
     "categories": [
       "hot",
@@ -83,7 +83,7 @@
     "id": "pumpkin-spice-latte",
     "title": "Pumpkin Spice Latte",
     "desc": "Autumn in a Cup",
-    "price": 185,
+    "price": 339,
     "image": "./assets/coffee_img/hot_pumpkin_spice_latte.jpg",
     "categories": [
       "hot",
@@ -96,7 +96,7 @@
     "id": "hot-caramel-latte",
     "title": "Hot Caramel Latte",
     "desc": "Caramel Indulgence",
-    "price": 190,
+    "price": 339,
     "image": "./assets/coffee_img/hot_caramel_latte.jpg",
     "categories": [
       "hot",
@@ -109,7 +109,7 @@
     "id": "hot-vanilla-latte",
     "title": "Hot Vanilla Latte",
     "desc": "Vanilla Dream",
-    "price": 185,
+    "price": 345,
     "image": "./assets/coffee_img/hot_vanilla_latte.jpg",
     "categories": [
       "hot",
@@ -122,7 +122,7 @@
     "id": "hot-matcha-latte",
     "title": "Hot Matcha Latte",
     "desc": "Earthy Refreshment",
-    "price": 220,
+    "price": 329,
     "image": "./assets/coffee_img/hot_matcha_latte.jpg",
     "categories": [
       "hot",
@@ -135,7 +135,7 @@
     "id": "flatwhite",
     "title": "Flatwhite",
     "desc": "Velvety & Strong",
-    "price": 170,
+    "price": 289,
     "image": "./assets/coffee_img/hot_flatwhite.jpg",
     "categories": [
       "hot"
@@ -147,7 +147,7 @@
     "id": "frappuccino",
     "title": "Frappuccino",
     "desc": "Blended & Icy",
-    "price": 170,
+    "price": 339,
     "image": "./assets/coffee_img/hot_frappuccino.jpg",
     "categories": [
       "hot"
@@ -159,7 +159,7 @@
     "id": "boba-coffee",
     "title": "Boba Coffee",
     "desc": "Chewy Pearl Twist",
-    "price": 170,
+    "price": 239,
     "image": "./assets/coffee_img/hot_boba_coffee.jpg",
     "categories": [
       "hot"
@@ -171,7 +171,7 @@
     "id": "hot-cappuccino",
     "title": "Hot Cappuccino",
     "desc": "Frothy Classic",
-    "price": 170,
+    "price": 279,
     "image": "./assets/coffee_img/hot_cappuccino.jpg",
     "categories": [
       "hot",
@@ -184,7 +184,7 @@
     "id": "chocolate-cappuccino",
     "title": "Chocolate Cappuccino",
     "desc": "Cocoa Delight",
-    "price": 190,
+    "price": 345,
     "image": "./assets/coffee_img/hot_chocolate_cappuccino.jpg",
     "categories": [
       "hot",
@@ -197,7 +197,7 @@
     "id": "french-vanilla-cappuccino",
     "title": "French Vanilla Cappuccino",
     "desc": "Creamy Vanilla",
-    "price": 190,
+    "price": 349,
     "image": "./assets/coffee_img/hot_french_vanilla_cappuccino.jpg",
     "categories": [
       "hot",
@@ -210,7 +210,7 @@
     "id": "butterscotch-cappuccino",
     "title": "Butterscotch Cappuccino",
     "desc": "Buttery Sweetness",
-    "price": 190,
+    "price": 355,
     "image": "./assets/coffee_img/hot_butterscotch_cappuccino.jpg",
     "categories": [
       "hot",
@@ -223,7 +223,7 @@
     "id": "ginger-cappuccino",
     "title": "Ginger Cappuccino",
     "desc": "Adrak Kick",
-    "price": 190,
+    "price": 335,
     "image": "./assets/coffee_img/hot_ginger_cappuccino.jpg",
     "categories": [
       "hot",
@@ -236,7 +236,7 @@
     "id": "maple-cinnamon-cappuccino",
     "title": "Maple Cinnamon Cappuccino",
     "desc": "Sweet Spice Foam",
-    "price": 190,
+    "price": 345,
     "image": "./assets/coffee_img/hot_maple_cinnamon_cappuccino.jpg",
     "categories": [
       "hot",
@@ -249,7 +249,7 @@
     "id": "mocha-cappuccino",
     "title": "Mocha Cappuccino",
     "desc": "Coffee Meets Cocoa",
-    "price": 190,
+    "price": 335,
     "image": "./assets/coffee_img/hot_mocha_cappuccino.jpeg",
     "categories": [
       "hot",
@@ -262,7 +262,7 @@
     "id": "hot-mocha-milk",
     "title": "Hot Mocha Milk",
     "desc": "Mocha Magic",
-    "price": 190,
+    "price": 325,
     "image": "./assets/coffee_img/hot_mocha_milk.jpg",
     "categories": [
       "hot"
@@ -274,7 +274,7 @@
     "id": "hot-caramel-macchiato",
     "title": "Hot Caramel Macchiato",
     "desc": "Caramel Layers",
-    "price": 210,
+    "price": 345,
     "image": "./assets/coffee_img/hot_caramel_macchiato.jpg",
     "categories": [
       "hot"
@@ -286,7 +286,7 @@
     "id": "iced-americano",
     "title": "Iced Americano",
     "desc": "Crisp & Refreshing",
-    "price": 150,
+    "price": 269,
     "image": "./assets/coffee_img/iced_americano.jpg",
     "categories": [
       "cold"
@@ -300,7 +300,7 @@
     "id": "iced-latte",
     "title": "Iced Latte",
     "desc": "Chilled Smoothness",
-    "price": 180,
+    "price": 299,
     "image": "./assets/coffee_img/iced_latte.jpg",
     "categories": [
       "cold",
@@ -313,7 +313,7 @@
     "id": "iced-caramel-latte",
     "title": "Iced Caramel Latte",
     "desc": "Caramel Crush",
-    "price": 200,
+    "price": 355,
     "image": "./assets/coffee_img/iced_caramel_latte.jpg",
     "categories": [
       "cold",
@@ -326,7 +326,7 @@
     "id": "iced-vanilla-latte",
     "title": "Iced Vanilla Latte",
     "desc": "Vanilla Breeze",
-    "price": 195,
+    "price": 365,
     "image": "./assets/coffee_img/iced_vanilla_latte.jpg",
     "categories": [
       "cold",
@@ -339,7 +339,7 @@
     "id": "iced-mocha-latte",
     "title": "Iced Mocha Latte",
     "desc": "Mocha Delight",
-    "price": 200,
+    "price": 345,
     "image": "./assets/coffee_img/iced_mocha_latte.jpg",
     "categories": [
       "cold",
@@ -352,7 +352,7 @@
     "id": "iced-matcha-latte",
     "title": "Iced Matcha Latte",
     "desc": "Cool Green Calm",
-    "price": 230,
+    "price": 339,
     "image": "./assets/coffee_img/iced_matcha_latte.jpg",
     "categories": [
       "cold",
@@ -365,7 +365,7 @@
     "id": "iced-vanilla-matcha-latte",
     "title": "Iced Vanilla Matcha Latte",
     "desc": "Matcha Bliss",
-    "price": 250,
+    "price": 349,
     "image": "./assets/coffee_img/iced_vanilla_matcha_latte.jpg",
     "categories": [
       "cold",
@@ -378,7 +378,7 @@
     "id": "iced-mocha",
     "title": "Iced Mocha",
     "desc": "Frosted Chocolate",
-    "price": 200,
+    "price": 335,
     "image": "./assets/coffee_img/iced_mocha.jpg",
     "categories": [
       "cold"
@@ -390,7 +390,7 @@
     "id": "iced-mexican-mocha",
     "title": "Iced Mexican Mocha",
     "desc": "Chocolate with a Kick",
-    "price": 220,
+    "price": 349,
     "image": "./assets/coffee_img/iced_mexican_mocha.jpg",
     "categories": [
       "cold"
@@ -402,7 +402,7 @@
     "id": "iced-cappuccino",
     "title": "Iced Cappuccino",
     "desc": "Chilled Foam Classic",
-    "price": 190,
+    "price": 299,
     "image": "./assets/coffee_img/iced_cappuccino.jpg",
     "categories": [
       "cold",
@@ -415,7 +415,7 @@
     "id": "frozen-vanilla-cappuccino",
     "title": "Frozen Vanilla Cappuccino",
     "desc": "Vanilla Frost",
-    "price": 190,
+    "price": 339,
     "image": "./assets/coffee_img/iced_french_vanilla_cappuccino.jpg",
     "categories": [
       "cold",
@@ -428,7 +428,7 @@
     "id": "butterscotch-iced-cappuccino",
     "title": "Butterscotch Iced Cappuccino",
     "desc": "Butterscotch Chill",
-    "price": 190,
+    "price": 355,
     "image": "./assets/coffee_img/iced_butterscotch_cappuccino.jpg",
     "categories": [
       "cold",
@@ -441,7 +441,7 @@
     "id": "iced-maple-cinnamon-cappuccino",
     "title": "Iced Maple Cinnamon Cappuccino",
     "desc": "Maple Spice Chill",
-    "price": 190,
+    "price": 365,
     "image": "./assets/coffee_img/iced_maple_cinnamon_cappuccino.jpg",
     "categories": [
       "cold",
@@ -454,7 +454,7 @@
     "id": "iced-caramel-macchiato",
     "title": "Iced Caramel Macchiato",
     "desc": "Sweet Layers",
-    "price": 220,
+    "price": 325,
     "image": "./assets/coffee_img/iced_caramel_macchiato.jpg",
     "categories": [
       "cold"
@@ -466,7 +466,8 @@
     "id": "chocolate-chip-cookie",
     "title": "Chocolate Chip Cookie",
     "desc": "Melty Original",
-    "price": 190,
+    "price": 270,
+    "quantity": 6,
     "image": "./assets/cookies_img/chocolate_chip_cookie.jpg",
     "categories": [
       "cookie"
@@ -478,7 +479,8 @@
     "id": "chocolate-peanut-butter-cookie",
     "title": "Chocolate & Peanut Butter Cookie",
     "desc": "Sweet & Nutty",
-    "price": 190,
+    "price": 300,
+    "quantity": 6,
     "image": "./assets/cookies_img/chocolate_and_peenut_butter_cookie.jpg",
     "categories": [
       "cookie"
@@ -490,7 +492,8 @@
     "id": "butter-cookie",
     "title": "Butter Cookie",
     "desc": "Melt-in-Mouth",
-    "price": 190,
+    "price": 240,
+    "quantity": 6,
     "image": "./assets/cookies_img/butter_cookie.jpg",
     "categories": [
       "cookie"
@@ -502,7 +505,8 @@
     "id": "brownie-cookie",
     "title": "Brownie Cookie",
     "desc": "Fudgy Centre",
-    "price": 190,
+    "price": 290,
+    "quantity": 6,
     "image": "./assets/cookies_img/Brownie_cookie.jpg",
     "categories": [
       "cookie"
@@ -514,7 +518,8 @@
     "id": "chocolate-heart-cookie",
     "title": "Chocolate Heart Cookie",
     "desc": "Baked with Love",
-    "price": 190,
+    "price": 330,
+    "quantity": 6,
     "image": "./assets/cookies_img/cutt_out_chocolate_sugar_cookie.jpg",
     "categories": [
       "cookie"
@@ -526,7 +531,8 @@
     "id": "peanut-butter-choco-chip-cookie",
     "title": "Peanut Butter Choco Chip Cookie",
     "desc": "Nutty Choco Crunch",
-    "price": 190,
+    "price": 300,
+    "quantity": 6,
     "image": "./assets/cookies_img/peenut_butter_chocolate_chip_cookie.jpg",
     "categories": [
       "cookie"
@@ -538,7 +544,8 @@
     "id": "danish-butter-cookie",
     "title": "Danish Butter Cookie",
     "desc": "Royal Danish Crunch",
-    "price": 190,
+    "price": 270,
+    "quantity": 6,
     "image": "./assets/cookies_img/danis_butter_cookie.jpg",
     "categories": [
       "cookie"
@@ -550,7 +557,8 @@
     "id": "oreo-chocolate-cookie",
     "title": "Oreo Chocolate Cookie",
     "desc": "Cookies & Cream",
-    "price": 190,
+    "price": 320,
+    "quantity": 6,
     "image": "./assets/cookies_img/oreo_chocolate_cookie.jpg",
     "categories": [
       "cookie"
@@ -562,7 +570,8 @@
     "id": "red-velvet-choco-chip-cookie",
     "title": "Red Velvet Choco Chip Cookie",
     "desc": "Ruby Indulgence",
-    "price": 190,
+    "price": 330,
+    "quantity": 6,
     "image": "./assets/cookies_img/red_velvet_chocolate_chip_cookie.jpg",
     "categories": [
       "cookie"
@@ -574,7 +583,8 @@
     "id": "strawberry-heart-cookie",
     "title": "Strawberry Heart Cookie",
     "desc": "Berry Sweetheart",
-    "price": 190,
+    "price": 340,
+    "quantity": 6,
     "image": "./assets/cookies_img/strawberry_heart_cookie.jpg",
     "categories": [
       "cookie"
@@ -586,7 +596,8 @@
     "id": "strawberry-cookie",
     "title": "Strawberry Cookie",
     "desc": "Fruity & Soft",
-    "price": 190,
+    "price": 300,
+    "quantity": 6,
     "image": "./assets/cookies_img/strawberry_cookie.jpg",
     "categories": [
       "cookie"
@@ -598,7 +609,8 @@
     "id": "lemon-sugar-cookie",
     "title": "Lemon Sugar Cookie",
     "desc": "Zesty & Bright",
-    "price": 190,
+    "price": 270,
+    "quantity": 6,
     "image": "./assets/cookies_img/lemon_sugar_cookie.jpg",
     "categories": [
       "cookie"
@@ -610,7 +622,8 @@
     "id": "smoked-chicken-wrap",
     "title": "Smoked Chicken Wrap",
     "desc": "Smoky & Hearty",
-    "price": 190,
+    "price": 335,
+    "quantity": 2,
     "image": "./assets/food_img/smoked_chicken_wrap.jpg",
     "categories": [
       "food"
@@ -622,7 +635,8 @@
     "id": "chicken-pepperoni-sandwich",
     "title": "Chicken Pepperoni Sandwich",
     "desc": "Spiced & Savoury",
-    "price": 190,
+    "price": 325,
+    "quantity": 2,
     "image": "./assets/food_img/chicken_peparoni_sandwich.jpg",
     "categories": [
       "food"
@@ -634,7 +648,8 @@
     "id": "chicken-taco",
     "title": "Chicken Taco",
     "desc": "Mexican Street Style",
-    "price": 190,
+    "price": 225,
+    "quantity": 2,
     "image": "./assets/food_img/chicken_taco.jpg",
     "categories": [
       "food"
@@ -646,7 +661,8 @@
     "id": "bbq-chicken-wrap",
     "title": "BBQ Chicken Wrap",
     "desc": "Sticky & Smoky",
-    "price": 190,
+    "price": 249,
+    "quantity": 2,
     "image": "./assets/food_img/bbq_chicken_wrap.jpg",
     "categories": [
       "food"
@@ -658,7 +674,8 @@
     "id": "tortilla-crispy-chicken-wrap",
     "title": "Tortilla Crispy Chicken Wrap",
     "desc": "Crunch in a Wrap",
-    "price": 190,
+    "price": 229,
+    "quantity": 2,
     "image": "./assets/food_img/tortilla_crispy_chicken_wrap.jpg",
     "categories": [
       "food"
@@ -670,7 +687,8 @@
     "id": "avocado-egg-sandwich",
     "title": "Avocado Egg Sandwich",
     "desc": "Creamy Protein Boost",
-    "price": 190,
+    "price": 399,
+    "quantity": 2,
     "image": "./assets/food_img/avocado_egg_sandwich.jpg",
     "categories": [
       "food"
@@ -682,7 +700,8 @@
     "id": "avocado-sandwich",
     "title": "Avocado Sandwich",
     "desc": "Fresh & Green",
-    "price": 190,
+    "price": 339,
+    "quantity": 2,
     "image": "./assets/food_img/avocado_sandwich.jpg",
     "categories": [
       "food"
@@ -694,7 +713,8 @@
     "id": "vegan-smoky-taco",
     "title": "Vegan Smoky Taco",
     "desc": "Plant-Powered Smoke",
-    "price": 190,
+    "price": 259,
+    "quantity": 4,
     "image": "./assets/food_img/vegan_smoky_taco.jpg",
     "categories": [
       "food"
@@ -706,7 +726,8 @@
     "id": "paneer-tikka-sandwich",
     "title": "Paneer Tikka Sandwich",
     "desc": "Desi Tandoori Bite",
-    "price": 190,
+    "price": 279,
+    "quantity": 4,
     "image": "./assets/food_img/paneer_tikka_sandwich.jpg",
     "categories": [
       "food"
@@ -718,7 +739,8 @@
     "id": "potato-cheese-balls",
     "title": "Potato Cheese Balls",
     "desc": "Crisp & Gooey",
-    "price": 190,
+    "price": 119,
+    "quantity": 12,
     "image": "./assets/food_img/potato_cheese_balls.jpg",
     "categories": [
       "food"
@@ -730,7 +752,8 @@
     "id": "crispy-chicken-nuggets",
     "title": "Crispy Chicken Nuggets",
     "desc": "Golden Poppers",
-    "price": 190,
+    "price": 179,
+    "quantity": 18,
     "image": "./assets/food_img/crispy_chicken_nuggets.jpg",
     "categories": [
       "food"
@@ -742,7 +765,8 @@
     "id": "cheese-sweet-corn-sandwich",
     "title": "Cheese & Sweet Corn Sandwich",
     "desc": "Cheesy & Sweet",
-    "price": 190,
+    "price": 159,
+    "quantity": 4,
     "image": "./assets/food_img/cheese_and_sweet_corn_sandwich.jpg",
     "categories": [
       "food"
@@ -754,7 +778,8 @@
     "id": "chocolate-croissant",
     "title": "Chocolate Croissant",
     "desc": "Flaky Choco Centre",
-    "price": 190,
+    "price": 289,
+    "quantity": 2,
     "image": "./assets/food_img/chocolate_croissant.jpg",
     "categories": [
       "food"
@@ -766,7 +791,8 @@
     "id": "vanilla-croissant",
     "title": "Vanilla Croissant",
     "desc": "Buttery Vanilla",
-    "price": 190,
+    "price": 239,
+    "quantity": 2,
     "image": "./assets/food_img/vanilla_croissant.jpg",
     "categories": [
       "food"
@@ -778,7 +804,8 @@
     "id": "veg-chilli-cheese-toast",
     "title": "Veg Chilli Cheese Toast",
     "desc": "Spicy Cheese Crunch",
-    "price": 190,
+    "price": 294,
+    "quantity": 6,
     "image": "./assets/food_img/veg_chilli_cheese_toast.jpg",
     "categories": [
       "food"
@@ -790,7 +817,7 @@
     "id": "french-fries",
     "title": "French Fries",
     "desc": "Crisp Golden Classic",
-    "price": 190,
+    "price": 159,
     "image": "./assets/food_img/french_fries.jpg",
     "categories": [
       "food"
