@@ -1,0 +1,277 @@
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background-color: #FFF8F0;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  position: fixed;
+  height: -moz-fit-content;
+  height: fit-content;
+  width: 90vw;
+  padding-inline: 4vw;
+  padding-top: 2vh;
+  background: transparent;
+  height: 8vh;
+  z-index: 5;
+  transition: ease-in-out;
+  transition-duration: 0.2s;
+}
+header a {
+  background: transparent;
+}
+header a svg {
+  background: transparent;
+}
+header a:hover {
+  transform: scale(1.1);
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2vh;
+}
+main .container1 {
+  min-height: 100vh;
+  width: -moz-min-content;
+  width: min-content;
+}
+main .container1 .top {
+  height: 70vh;
+}
+main .container1 .top .prod_img {
+  overlay: auto;
+}
+main .container1 .top .prod_img img {
+  overflow: hidden;
+  position: absolute;
+}
+main .container1 .top .prod_img img:first-child {
+  top: 19vh;
+  left: 13vh;
+  width: 38vh;
+  height: 38vh;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transform: rotate(-5deg);
+  z-index: 1;
+}
+main .container1 .top .prod_img img:nth-child(2) {
+  top: 12vh;
+  left: 5vh;
+  width: 56vh;
+  background: transparent;
+  z-index: 2;
+}
+main .container1 .top .prod_img img:nth-child(3) {
+  background: transparent;
+  opacity: 80%;
+  width: 51vh;
+  top: 20vh;
+  z-index: 3;
+}
+main .container1 .bottom {
+  position: relative;
+  height: -moz-fit-content;
+  height: fit-content;
+  padding-top: 2vh;
+  padding-left: 10vh;
+  z-index: 5;
+  background: transparent;
+}
+main .container1 .bottom p {
+  font-family: "Arizonia", cursive;
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-style: normal;
+  width: 45vh;
+  font-size: 2.4rem;
+  font-weight: 200;
+  color: #4B2E2B;
+  z-index: 5;
+  background: transparent;
+}
+main .container2 {
+  min-height: 100vh;
+}
+main .container2 img {
+  position: absolute;
+  opacity: 60%;
+  background: transparent;
+  z-index: 1;
+}
+main .container2 .headings {
+  position: relative;
+  height: -moz-fit-content;
+  height: fit-content;
+  margin-top: 12vh;
+  margin-bottom: 2vh;
+  z-index: 2;
+  background: transparent;
+}
+main .container2 .headings h1 {
+  font-family: "Basic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.4rem;
+  font-weight: 600;
+  background: transparent;
+}
+main .container2 .headings h2 {
+  font-family: "Arizonia", cursive;
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-style: normal;
+  font-size: 1.6rem;
+  font-weight: 400;
+  background: transparent;
+}
+main .container2 .headings p {
+  font-family: "Basic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: transparent;
+  font-size: 1.2rem;
+}
+main .container2 .btns div {
+  position: relative;
+  width: -moz-fit-content;
+  width: fit-content;
+  background: transparent;
+  z-index: 2;
+}
+main .container2 .btns div a {
+  font-family: "Basic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: linear-gradient(to right, #8C5A3C, #C08552);
+  height: 4.5vh;
+  margin-right: 1vh;
+  margin-bottom: 1vh;
+  border-radius: 1vh;
+  border: 2px solid #8C5A3C;
+  color: #FFF8F0;
+  font-size: 1.1rem;
+  opacity: 85%;
+  transition: ease-in;
+  transition-duration: 0.2s;
+  text-decoration: none;
+}
+main .container2 .btns div a svg {
+  background: transparent;
+  margin-left: 1vh;
+}
+main .container2 .btns div a:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  opacity: 100%;
+}
+main .container2 .btns div:first-child {
+  display: flex;
+}
+main .container2 .btns div:first-child a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30vh;
+}
+main .container2 .btns div:last-child a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 61vh;
+}
+main .container2 .desc div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .container2 .desc div img {
+  position: absolute;
+  background: transparent;
+  top: 44vh;
+  height: 50vh;
+  z-index: 1;
+}
+main .container2 .desc h2 {
+  font-family: "Arizonia", cursive;
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-style: normal;
+  position: relative;
+  margin-top: 5vh;
+  font-size: 2rem;
+  background: transparent;
+  z-index: 2;
+}
+main .container2 .desc p {
+  font-family: "Englebert", cursive;
+  font-weight: 400;
+  font-style: normal;
+  position: relative;
+  margin-top: 2vh;
+  width: 40vw;
+  font-size: 1.3rem;
+  background: transparent;
+  z-index: 2;
+}
+main .container3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+main .container3 img {
+  background: transparent;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: start;
+  justify-content: space-evenly;
+  background-color: #4B2E2B;
+  color: #FFF8F0;
+  padding-bottom: 5vh;
+}
+footer .container {
+  font-family: "Basic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: transparent;
+  padding-block: 5vh;
+}
+footer .container h1 {
+  width: 100%;
+  text-align: center;
+  background-color: transparent;
+  border-bottom: 1px solid #FFF8F0;
+  margin-bottom: 1vh;
+}
+footer .container a {
+  background-color: transparent;
+  text-decoration: none;
+  color: #FFF8F0;
+  font-size: 1.4rem;
+  margin-block: 5px;
+}
+footer .container a img {
+  background-color: transparent;
+  height: 1.4rem;
+}/*# sourceMappingURL=product.css.map */
