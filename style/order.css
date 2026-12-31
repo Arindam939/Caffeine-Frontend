@@ -1,0 +1,218 @@
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background-color: #FFF8F0;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  position: fixed;
+  height: -moz-fit-content;
+  height: fit-content;
+  width: 90vw;
+  padding-inline: 4vw;
+  padding-top: 2vh;
+  background: transparent;
+  height: 8vh;
+  z-index: 5;
+  transition: ease-in-out;
+  transition-duration: 0.2s;
+}
+header a {
+  background: transparent;
+}
+header a svg {
+  background: transparent;
+}
+header a:hover {
+  transform: scale(1.1);
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+}
+main .container1 {
+  height: auto;
+}
+main .container1 .image img {
+  position: absolute;
+  background: transparent;
+}
+main .container1 .image img:first-child {
+  top: 20vh;
+  left: 11.5vh;
+  height: 35vh;
+  width: 33vh;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transform: rotate(-10deg);
+}
+main .container1 .image img:last-child {
+  top: 8vh;
+  left: 6vh;
+  height: 60vh;
+}
+main .container1 .bottom-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  margin-top: 68vh;
+  margin-left: 4vh;
+  background: transparent;
+  height: auto;
+  width: 22vw;
+}
+main .container1 .bottom-image img {
+  background: transparent;
+}
+main .container2 {
+  font-family: "Englebert", cursive;
+  font-weight: 400;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+main .container2 .banner {
+  background: transparent;
+}
+main .container2 .banner img {
+  top: 0;
+  left: 80vh;
+  position: absolute;
+  background: transparent;
+  height: 14vh;
+  width: 32.5vh;
+}
+main .container2 .banner span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 4.5vh;
+  left: 85.2vh;
+  height: 8vh;
+  width: 22.5vh;
+  font-size: 2.5vh;
+  color: #4B2E2B;
+  background: transparent;
+}
+main .container2 .customizing-section {
+  margin-top: 18vh;
+  height: auto;
+  width: 40vw;
+  border-radius: 2vh;
+  background-color: rgba(192, 133, 82, 0.7019607843);
+  border: 2px solid #8C5A3C;
+}
+main .container2 .customizing-section .slide-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: flex-start;
+  position: relative;
+  height: 4vh;
+  width: auto;
+  margin-block: 2vh;
+  margin-inline: 2vh;
+  border-radius: 2.2vh;
+  padding: 0;
+  background-color: #FFF8F0;
+  border: 2px solid #8C5A3C;
+}
+main .container2 .customizing-section .slide-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(20vw - 2vh);
+  height: 4vh;
+  border-radius: 2vh;
+  border: 2px solid #8C5A3C;
+  background: #C08552;
+  opacity: 100%;
+  box-sizing: border-box;
+  transition: transform 0.5s ease;
+}
+main .container2 .customizing-section .slide-btn:has(label:nth-of-type(2) input:checked)::before {
+  transform: translateX(100%);
+}
+main .container2 .customizing-section .slide-btn label {
+  display: block;
+  cursor: pointer;
+  background: transparent;
+}
+main .container2 .customizing-section .slide-btn label input {
+  position: absolute;
+  opacity: 0;
+}
+main .container2 .customizing-section .slide-btn label input:checked + span {
+  color: #FFF8F0;
+}
+main .container2 .customizing-section .slide-btn label input:focus-visible + span {
+  outline: 2px solid #8C5A3C;
+}
+main .container2 .customizing-section .slide-btn label span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  height: 4vh;
+  width: calc(20vw - 2vh);
+  border-radius: 2vh;
+  color: #C08552;
+  transition: color 0.5s ease;
+  background: transparent;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: start;
+  justify-content: space-evenly;
+  background-color: #4B2E2B;
+  color: #FFF8F0;
+  padding-bottom: 5vh;
+}
+footer .container {
+  font-family: "Basic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: transparent;
+  padding-block: 5vh;
+}
+footer .container h1 {
+  width: 100%;
+  text-align: center;
+  background-color: transparent;
+  border-bottom: 1px solid #FFF8F0;
+  margin-bottom: 1vh;
+}
+footer .container a {
+  background-color: transparent;
+  text-decoration: none;
+  color: #FFF8F0;
+  font-size: 1.4rem;
+  margin-block: 5px;
+}
+footer .container a img {
+  background-color: transparent;
+  height: 1.4rem;
+}/*# sourceMappingURL=order.css.map */
